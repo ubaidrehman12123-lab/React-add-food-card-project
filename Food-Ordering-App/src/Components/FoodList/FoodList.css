@@ -1,0 +1,75 @@
+.FoodList-body {
+    width: 65%;
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 15px;
+    padding: 20px;
+}
+
+.FoodList-nav {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.FoodList-nav img {
+    width: 45px;
+}
+
+.FoodList-nav h3 {
+    font-size: 28px;
+}
+
+.food-content {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.food-content>div {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, .15);
+    transition: .3s;
+}
+
+.food-content>div:hover {
+    transform: translateY(-5px);
+}
+
+.food-content img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.food-content h3 {
+    margin-top: 10px;
+}
+
+.food-content p {
+    color: #ff6b00;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.food-content button {
+    margin-top: 10px;
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    background: #ff6b00;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    transition: .3s;
+}
+
+.food-content button:hover {
+    background: #e65c00;
+}
